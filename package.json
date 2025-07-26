@@ -1,0 +1,12 @@
+{
+  "name": "rolldown-generate-chunk",
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c",
+    "build:rollup": "rollup -c"
+  },
+  "devDependencies": {
+    "rolldown": "^1.0.0-beta.29",
+    "rollup": "^4.45.1"
+  }
+}
